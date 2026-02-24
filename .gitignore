@@ -1,0 +1,8 @@
+# Cursor / IDE
+agent-transcripts/
+terminals/
+mcps/
+
+# OS
+.DS_Store
+Thumbs.db
